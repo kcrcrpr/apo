@@ -141,7 +141,7 @@ header {
 /* --- A4 PAGE DESIGN --- */
 .page {
     width: 210mm;
-    height: 297mm; /* Fixed height for A4 */
+    height: 297mm;
     padding: 15mm;
     margin: 20px auto;
     background: white;
@@ -154,16 +154,13 @@ header {
 }
 
 .page-header {
-    border-bottom: 2px solid #000;
     padding-bottom: 5px;
     margin-bottom: 15px;
     display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
+    align-items: center;
 }
 
 .report-title { font-size: 14pt; font-weight: bold; }
-.page-info { font-size: 9pt; text-align: right; }
 
 .photo-grid {
     display: grid;
@@ -178,7 +175,7 @@ header {
     padding: 5px;
     display: flex;
     flex-direction: column;
-    height: 115mm; /* Balanced for 4 photos per A4 */
+    height: 115mm;
 }
 
 .image-wrapper {
@@ -212,7 +209,6 @@ header {
 .page-footer {
     margin-top: 10px;
     padding-top: 5px;
-    border-top: 1px solid #000;
     font-size: 8pt;
     display: flex;
     justify-content: space-between;

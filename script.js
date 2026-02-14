@@ -5,7 +5,6 @@ const App = {
     init() {
         this.setupLogin();
         
-        // Oturum kontrolü (Basit)
         if (sessionStorage.getItem('isLoggedIn') === 'true') {
             this.showMainContent();
         }
@@ -45,7 +44,6 @@ const App = {
         const container = document.getElementById('app-container');
         const statusText = document.getElementById('status-text');
 
-        // Verileri düzleştir
         imageData.forEach(folder => {
             folder.images.forEach(imgPath => {
                 this.allPhotos.push({
@@ -76,22 +74,15 @@ const App = {
         const page = document.createElement('div');
         page.className = 'page';
         
-        const now = new Date().toLocaleDateString('tr-TR', { 
-            day: '2-digit', month: '2-digit', year: 'numeric'
-        });
-
+        // Üst ve alt bilgiler kaldırıldı, sadece başlık ve ana yapı korundu
         page.innerHTML = `
-            <div class="page-header">
+            <div class="page-header" style="justify-content: center;">
                 <div class="report-title">⚖️ FOTOĞRAF KANIT RAPORU</div>
-                <div class="page-info">
-                    Dosya No: ${now.replace(/\./g, '')}-${pageNum}<br>
-                    Sunum Tarihi: ${now}
-                </div>
             </div>
             <div class="photo-grid"></div>
             <div class="page-footer">
                 <div>Dijital Veri Doğrulama Sistemi (V.2.0)</div>
-                <div>Sayfa ${pageNum} / ${totalPages}</div>
+                <div style="visibility: hidden;">Sayfa ${pageNum} / ${totalPages}</div>
             </div>
         `;
 
