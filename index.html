@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Kanıt Sistemi | Güvenli Giriş</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+</head>
+<body>
+    <!-- Login Panel -->
+    <div id="login-screen">
+        <div class="login-card">
+            <div class="login-header">
+                <div class="court-logo">⚖️</div>
+                <h2>Dijital Kanıt Arşivi</h2>
+                <p>Lütfen devam etmek için kimlik bilgilerinizi doğrulayın.</p>
+            </div>
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="username">Kullanıcı Adı</label>
+                    <input type="text" id="username" autocomplete="off" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Şifre</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="login-btn">Sisteme Giriş Yap</button>
+                <p id="login-error" class="error-msg">Hatalı kullanıcı adı veya şifre!</p>
+            </form>
+            <div class="login-footer">
+                T.C. Adalet Sistemi Uyumlu Sunum Formatı
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden by default) -->
+    <div id="main-content" style="display: none;">
+        <div id="loader">
+            <div class="spinner"></div>
+            <p id="status-text">Veriler yükleniyor...</p>
+        </div>
+
+        <header class="no-print">
+            <div>
+                <h1>Dijital Kanıt Dosyası</h1>
+                <p style="margin:0; opacity: 0.8; font-size:0.8rem;">Resmi Fotoğraf Arşivi Sunum Sistemi</p>
+            </div>
+            <div class="btn-group">
+                <button id="print-btn" class="btn btn-primary">PDF / Yazdır</button>
+                <button id="logout-btn" class="btn">Güvenli Çıkış</button>
+            </div>
+        </header>
+
+        <main id="app-container">
+            <!-- JS will populate .page elements here -->
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
